@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markintosh — Convert documents to Markdown on your Mac</title>
+  <meta name="description" content="Turn PDFs, scans, Office files and folders into editable Markdown on your Mac. A free, open-source Swift app with on-device OCR from Apple Vision.">
+  <link rel="canonical" href="https://imadreamerboy.github.io/markintosh/">
+  <meta property="og:title" content="Markintosh">
+  <meta property="og:description" content="Drop in a document. Get editable Markdown. Everything runs on your Mac.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://imadreamerboy.github.io/markintosh/">
+  <meta property="og:image" content="https://imadreamerboy.github.io/markintosh/assets/share.png">
+  <meta property="og:image:alt" content="Markintosh, a smiling pixel computer printing Markdown">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="page.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="get" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14.4A9.2 9.2 0 0 1 9.6 3.3 9 9 0 1 0 20.7 14.4Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2m11.6 11.6L20 20M4 20l2.2-2.2M17.8 6.2 20 4"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V5a2 2 0 0 1 2-2h10v1"/></symbol>
+    <symbol id="scan" viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5M7 9h10M7 12.5h10M7 16h6"/></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM13 2v6h6M9 12h6m-6 4h6"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M3 9h18M3 14.5h18M10 9v11"/></symbol>
+  </svg>
+
+  <header class="wrap masthead">
+    <a class="brand" href="#top">
+      <img src="assets/icon.png" width="40" height="40" alt="">
+      Markintosh
+    </a>
+    <nav aria-label="Main">
+      <a href="#examples">Examples</a>
+      <a href="#formats">Formats</a>
+      <a href="#install">Install</a>
+      <a class="github" href="https://github.com/imadreamerboy/markintosh">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg aria-hidden="true"><use href="#moon"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline">Documents in.<br><em>Markdown out.</em></h1>
+        <p>Drop in a PDF, scan or Office file. Markintosh turns it into editable Markdown, right on your Mac.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/imadreamerboy/markintosh/releases/download/v0.3.0/Markintosh-0.3.0-macOS-arm64.zip"><svg aria-hidden="true"><use href="#get"/></svg>Download for Mac</a>
+          <a class="guide" href="#install">Install guide <svg aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+        <p class="meta">v0.3.0 beta <span>·</span> Apple silicon <span>·</span> macOS 26+ <span>·</span> 1.1 MB</p>
+        <p class="notice">Apple hasn’t notarised this beta. macOS may block it.</p>
+      </div>
+      <img class="illustration" src="assets/press.svg" width="736" height="592" alt="" fetchpriority="high">
+    </section>
+
+    <section class="stage" id="examples" aria-labelledby="examples-title">
+      <div class="wrap">
+        <div class="stage-head">
+          <h2 id="examples-title">Inside Markintosh</h2>
+          <div class="choices" role="group" aria-label="Show an example" hidden>
+            <button type="button" aria-controls="pdf" aria-pressed="true"><svg aria-hidden="true"><use href="#scan"/></svg>Scanned PDF</button>
+            <button type="button" aria-controls="word" aria-pressed="false"><svg aria-hidden="true"><use href="#doc"/></svg>Word</button>
+            <button type="button" aria-controls="csv" aria-pressed="false"><svg aria-hidden="true"><use href="#grid"/></svg>CSV</button>
+          </div>
+        </div>
+        <div class="gallery">
+          <figure id="pdf">
+            <a class="screen" href="assets/print.webp" target="_blank" rel="noopener" aria-label="Open full-size PDF example in a new tab">
+              <img src="assets/print.webp" width="1960" height="1290" alt="The scanned harbour log beside its Markdown table. The depths and percentages match the original.">
+            </a>
+            <figcaption>
+              <p><strong>Read a scan.</strong> Apple Vision recognises text on your Mac. Compare the result with the original and check numbers and signs.</p>
+              <div class="files">
+                <a href="samples/Harbour%20log.pdf" download>PDF <svg aria-hidden="true"><use href="#get"/></svg></a>
+                <a href="samples/Harbour%20log.md" download>Markdown <svg aria-hidden="true"><use href="#get"/></svg></a>
+              </div>
+            </figcaption>
+          </figure>
+          <figure id="word">
+            <a class="screen" href="assets/notes.webp" target="_blank" rel="noopener" aria-label="Open full-size Word example in a new tab">
+              <img src="assets/notes.webp" width="1960" height="1290" alt="Markdown from a Word document with headings, emphasis and a table of species, alongside the formatted preview." loading="lazy">
+            </a>
+            <figcaption>
+              <p><strong>Convert a Word document.</strong> Keep headings, emphasis and tables. Preview your changes before you copy the Markdown or save a file.</p>
+              <div class="files">
+                <a href="samples/Survey%20notes.docx" download>DOCX <svg aria-hidden="true"><use href="#get"/></svg></a>
+                <a href="samples/Survey%20notes.md" download>Markdown <svg aria-hidden="true"><use href="#get"/></svg></a>
+              </div>
+            </figcaption>
+          </figure>
+          <figure id="csv">
+            <a class="screen" href="assets/weather.webp" target="_blank" rel="noopener" aria-label="Open full-size CSV example in a new tab">
+              <img src="assets/weather.webp" width="1960" height="1290" alt="Six weather readings from a CSV file converted to a Markdown table with time, wind and sky columns." loading="lazy">
+            </a>
+            <figcaption>
+              <p><strong>Turn rows into a table.</strong> Copy the Markdown table from a CSV file or save it with the other results in the folder.</p>
+              <div class="files">
+                <a href="samples/Weather.csv" download>CSV <svg aria-hidden="true"><use href="#get"/></svg></a>
+                <a href="samples/Weather.md" download>Markdown <svg aria-hidden="true"><use href="#get"/></svg></a>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+        <p id="feedback" role="status"></p>
+      </div>
+    </section>
+
+    <section class="wrap split" id="formats" aria-labelledby="formats-title">
+      <div>
+        <h2 id="formats-title">What can I <br>drop in?</h2>
+        <p>Drop a whole folder or paste a screenshot with <kbd>⌘V</kbd>. For a long PDF, choose just the pages you need with <kbd>⌥⌘P</kbd>.</p>
+      </div>
+      <dl>
+        <div><dt>PDFs and scans</dt><dd>PDF, JPEG, PNG, HEIC, TIFF, WebP</dd></div>
+        <div><dt>Office files</dt><dd>Word, Excel, PowerPoint, OpenDocument</dd></div>
+        <div><dt>Books and text</dt><dd>EPUB, HTML, RTF, Markdown, plain text</dd></div>
+        <div><dt>Data and notebooks</dt><dd>CSV, TSV, JSON, JSONL, XML, Jupyter</dd></div>
+      </dl>
+      <a class="more" href="https://github.com/imadreamerboy/markintosh#supported-files">All formats and limits <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </section>
+
+    <section class="wrap split install" id="install" aria-labelledby="install-title">
+      <div>
+        <h2 id="install-title">Install the beta</h2>
+        <p>Free and open source. Markintosh runs locally on Apple silicon with macOS 26 or later. No Python or extra OCR models to install.</p>
+        <a class="more" href="https://github.com/imadreamerboy/markintosh/releases/tag/v0.3.0">Release notes and checksum <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <div>
+        <ol>
+          <li><a href="https://github.com/imadreamerboy/markintosh/releases/download/v0.3.0/Markintosh-0.3.0-macOS-arm64.zip">Download Markintosh 0.3.0</a> and open the ZIP.</li>
+          <li>Drag <strong>Markintosh.app</strong> into Applications and open it.</li>
+          <li>Try the <a href="samples/Harbour%20log.pdf" download>sample scan</a>. Drop it into the window, then choose <strong>Original</strong> to check the table.</li>
+        </ol>
+        <details>
+          <summary>What if macOS blocks the app?</summary>
+          <p>This beta is signed locally. Apple hasn’t notarised it. Only proceed if you trust the source. Read <a href="https://support.apple.com/en-us/102445">Apple’s guidance</a> or <a href="https://github.com/imadreamerboy/markintosh#build-from-source">build it from source</a>.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/icon.png" width="32" height="32" alt="">Markintosh</a>
+      <a href="https://github.com/imadreamerboy/markintosh/blob/main/LICENSE">MIT licence</a>
+      <a href="https://github.com/imadreamerboy/markintosh/issues">Report an issue <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
