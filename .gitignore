@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+.build-app.*/
+.DS_Store
+/Markintosh.app/
+/Markintosh-*.zip
+/Markintosh-*.zip.sha256

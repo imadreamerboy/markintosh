@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1024" height="1024">
+  <title>Markintosh</title>
+  <defs>
+    <linearGradient id="sky" x2="0.22" y2="1">
+      <stop stop-color="#83bdff"/>
+      <stop offset=".5" stop-color="#407bff"/>
+      <stop offset="1" stop-color="#1539d0"/>
+    </linearGradient>
+    <linearGradient id="body" x2="0" y2="1">
+      <stop stop-color="#fffdf3"/>
+      <stop offset="1" stop-color="#dfd8c6"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0.17" y2="1">
+      <stop stop-color="#112469"/>
+      <stop offset=".65" stop-color="#173cc0"/>
+      <stop offset="1" stop-color="#295af7"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#b0a796"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" stroke="#173abb" stroke-opacity=".35" d="M75 15H181Q241 15 241 75V181Q241 241 181 241H75Q15 241 15 181V75Q15 15 75 15Z"/>
+  <path d="M16 130V75Q16 16 75 16H181Q240 16 240 75V130" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+  <g stroke-linejoin="round">
+    <g fill="#102da0" opacity=".5">
+      <rect x="57" y="52" width="151" height="157" rx="18"/>
+      <rect x="66" y="194" width="133" height="30" rx="10"/>
+    </g>
+    <rect x="61" y="183" width="134" height="34" rx="8" fill="#c6bdab" stroke="#182343" stroke-width="6"/>
+    <path d="M65 192H191V206H65Z" fill="#817e7b"/>
+    <rect x="51" y="40" width="154" height="157" rx="16" stroke="#182343" stroke-width="6" fill="url(#body)"/>
+    <rect x="56" y="45" width="144" height="147" rx="11" fill="none" stroke="url(#rim)" stroke-width="4"/>
+    <path d="M76 59Q128 55 180 59Q191 60 191 72V137Q191 148 179 149Q128 153 77 149Q65 148 65 137V72Q65 60 76 59Z" fill="#a59f93" stroke="#fffcf3" stroke-width="2"/>
+    <path d="M85 65Q128 61 171 65Q183 66 184 79Q186 105 184 129Q183 141 171 142Q128 146 85 142Q73 141 72 129Q70 105 72 79Q73 66 85 65Z" fill="url(#glass)" stroke="#111a33" stroke-width="6"/>
+    <path d="M80 89V80Q81 72 90 72L127 70L82 81Z" fill="#abcfff" opacity=".5"/>
+    <path fill="#fffdf3" d="M104 84H113V103H104ZM143 84H152V103H143ZM104 111H112V117H119V121H137V117H144V111H152V120H146V126H139V130H117V126H110V120H104Z"/>
+    <g stroke="#22304b" stroke-width="4.6" transform="translate(71 162) skewX(-10)">
+      <path d="M7 0V22M17 0V22M0 7H24M0 15H24"/>
+    </g>
+    <rect x="119" y="165" width="69" height="10" rx="4" fill="#fffae8"/>
+    <rect x="119" y="164" width="69" height="8" rx="3" fill="#24263a"/>
+    <rect x="176" y="179" width="11" height="5" rx="2" fill="#ef5d2f"/>
+  </g>
+</svg>
