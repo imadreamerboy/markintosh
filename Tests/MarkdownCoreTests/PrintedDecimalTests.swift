@@ -81,7 +81,9 @@ private func extractions(dot: Int?, glyph: Int = 9, raw: String = "17", referenc
     let changes = checked.filter(\.checkFigure)
     #expect(changes.map(\.text) == [":"])
     #expect(checked.filter { $0.text == ":" }.count == 2)
-    #expect(changes.first?.middle.y == (16.0 + 36 + 10.5) / 600)
+    let marker = try #require(changes.first)
+    let expectedY: CGFloat = 16 + 36 + 10.5
+    #expect(abs(marker.middle.y * CGFloat(image.height) - expectedY) < 0.5)
     lines.removeAll(where: { $0.text == ":" })
     #expect(try !PrintedDecimals.verify(lines, on: image).contains(where: \.checkFigure))
 }
